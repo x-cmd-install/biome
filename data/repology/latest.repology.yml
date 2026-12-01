@@ -1,7 +1,7 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.6.2
+  version: 1.7.0
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -11,29 +11,7 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.6.3
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: nix_stable_25_05
-  srcname: biome
-  visiblename: biome
-  version: 1.9.4
-  origversion: null
-  status: outdated
-  summary: Toolchain of the web
-  maintainers:
-    - figsoda@pm.me
-    - isabel@isabelroses.com
-  licenses:
-    - MIT
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.3.2
+  version: 1.7.1
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -43,134 +21,27 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.3.0
+  version: 1.7.2
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
   licenses:
     - Apache License 2.0
     - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.3.1
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.3.3
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.4.0
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.4.1
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.5.0
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.5.1
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.5.2
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.5.3
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: wikidata
-  srcname: Q137943910
-  visiblename: Biome
-  version: 1.6.0
-  origversion: null
-  status: legacy
-  summary: JavaScript and TypeScript toolchain
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: nix_stable_26_05
-  srcname: biome
-  visiblename: biome
-  version: 2.4.15
-  origversion: null
-  status: outdated
-  summary: Toolchain of the web
-  maintainers:
-    - isabel@isabelroses.com
-    - me@wrb.bz
-    - eveeg1971@gmail.com
-    - schahin@rouhanizadeh.de
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: biome
-  visiblename: biome
-  version: 2.3.6
-  origversion: null
-  status: outdated
-  summary: Toolchain of the web
-  maintainers:
-    - isabel@isabelroses.com
-    - me@wrb.bz
-    - eveeg1971@gmail.com
-  licenses:
-    - MIT
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
   version: 1.6.1
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.6.2
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -222,14 +93,24 @@
     - MIT or Apache-2.0
   categories:
     - Development/Tools
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.6.3
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
 - repo: arch
   subrepo: extra
   srcname: biome
   binname: biome
   visiblename: biome
-  version: 2.6.8
-  origversion: 2.6.8-1
-  status: outdated
+  version: 2.6.9
+  origversion: 2.6.9-1
+  status: newest
   summary: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
   licenses:
     - MIT
@@ -270,8 +151,8 @@
   srcname: biome
   binname: biome
   visiblename: biome
-  version: 2.6.7
-  origversion: 2.6.7-1
+  version: 2.6.8
+  origversion: 2.6.8-1
   status: outdated
   summary: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
   licenses:
@@ -281,9 +162,9 @@
   srcname: biome
   binname: biome
   visiblename: biome
-  version: 2.6.8
-  origversion: 2.6.8-1
-  status: outdated
+  version: 2.6.9
+  origversion: 2.6.9-1
+  status: newest
   summary: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
   licenses:
     - MIT
@@ -308,6 +189,45 @@
   maintainers:
     - figsoda@pm.me
     - isabel@isabelroses.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: biome
+  visiblename: biome
+  version: 1.9.4
+  origversion: null
+  status: outdated
+  summary: Toolchain of the web
+  maintainers:
+    - figsoda@pm.me
+    - isabel@isabelroses.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: biome
+  visiblename: biome
+  version: 2.3.6
+  origversion: null
+  status: outdated
+  summary: Toolchain of the web
+  maintainers:
+    - isabel@isabelroses.com
+    - me@wrb.bz
+    - eveeg1971@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: biome
+  visiblename: biome
+  version: 2.4.15
+  origversion: null
+  status: outdated
+  summary: Toolchain of the web
+  maintainers:
+    - isabel@isabelroses.com
+    - me@wrb.bz
+    - eveeg1971@gmail.com
+    - schahin@rouhanizadeh.de
   licenses:
     - MIT
 - repo: nix_unstable
@@ -360,6 +280,16 @@
   status: newest
   licenses:
     - MIT
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.6.4
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
 - repo: tur
   srcname: biome
   binname: biome
@@ -483,7 +413,7 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.6.4
+  version: 1.3.0
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -493,7 +423,7 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.7.0
+  version: 1.3.1
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -503,7 +433,7 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.7.1
+  version: 1.3.2
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
@@ -513,7 +443,77 @@
 - repo: wikidata
   srcname: Q137943910
   visiblename: Biome
-  version: 1.7.2
+  version: 1.3.3
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.4.0
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.4.1
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.5.0
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.5.1
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.5.2
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.5.3
+  origversion: null
+  status: legacy
+  summary: JavaScript and TypeScript toolchain
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: wikidata
+  srcname: Q137943910
+  visiblename: Biome
+  version: 1.6.0
   origversion: null
   status: legacy
   summary: JavaScript and TypeScript toolchain
