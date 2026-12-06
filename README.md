@@ -38,22 +38,22 @@ Total: **1,556,101** lines of code across **14355** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 26,351 · **Forks**: 1,545 · **Open issues**: 3,846 · **Contributors**: 811
+- **Stars**: 26,366 · **Forks**: 1,551 · **Open issues**: 3,849 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 171 · **Merged PRs**: 7237 · **Open PRs**: 266 · **Closed issues**: 3563 · **Open issues**: 283 · **Commits**: 11983
+- **Releases**: 171 · **Merged PRs**: 7237 · **Open PRs**: 277 · **Closed issues**: 3563 · **Open issues**: 286 · **Commits**: 11983
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 269 | 131 | 76 | 49 | 454 |
-| last60d | 2026-10-06 | 10 | 765 | 189 | 181 | 88 | 981 |
-| 90d | 2026-09-06 | 13 | 1107 | 203 | 261 | 112 | 1339 |
-| last180d | 2026-06-08 | 27 | 1651 | 233 | 470 | 154 | 2064 |
-| 360d | 2025-12-10 | 51 | 2849 | 258 | 944 | 213 | 3807 |
-| last720d | 2024-12-15 | 95 | 4599 | 266 | 2131 | 270 | 4897 |
+| 30d | 2026-11-06 | 5 | 265 | 142 | 70 | 51 | 331 |
+| last60d | 2026-10-07 | 10 | 750 | 197 | 178 | 90 | 855 |
+| 90d | 2026-09-07 | 13 | 1093 | 214 | 259 | 115 | 1244 |
+| last180d | 2026-06-09 | 27 | 1644 | 244 | 470 | 157 | 2017 |
+| 360d | 2025-12-11 | 51 | 2847 | 269 | 940 | 216 | 3757 |
+| last720d | 2024-12-16 | 95 | 4592 | 277 | 2129 | 272 | 4896 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:38:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:00Z._
