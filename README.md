@@ -14,14 +14,14 @@ x install biome
 
 ## Code insight
 
-Total: **1,556,623** lines of code across **14355** files in the top 5 languages.
+Total: **1,560,632** lines of code across **14362** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,192,113 | 22,810 | 90,022 | 5657 |
-| TypeScript | 123,639 | 17,971 | 8,477 | 2361 |
+| Rust | 1,193,006 | 22,844 | 90,166 | 5658 |
+| TypeScript | 123,799 | 17,981 | 8,512 | 2365 |
 | Json | 77,346 | 0 | 36 | 1798 |
-| JavaScript | 75,994 | 7,283 | 11,871 | 3637 |
+| JavaScript | 76,035 | 7,285 | 11,880 | 3639 |
 | Css | 19,742 | 1,193 | 3,881 | 902 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,556,623** lines of code across **14355** files in the top 5 languages
 ## Release
 
 - **Latest**: `@biomejs/biome@2.6.10` (2026-12-03)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 26,410 · **Forks**: 1,489 · **Open issues**: 3,859 · **Contributors**: 811
+- **Stars**: 26,421 · **Forks**: 1,485 · **Open issues**: 3,859 · **Contributors**: 812
 
 ## Totals (cumulative)
 
-- **Releases**: 171 · **Merged PRs**: 7243 · **Open PRs**: 285 · **Closed issues**: 3565 · **Open issues**: 294 · **Commits**: 11988
+- **Releases**: 171 · **Merged PRs**: 7249 · **Open PRs**: 288 · **Closed issues**: 3569 · **Open issues**: 290 · **Commits**: 11994
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 246 | 148 | 67 | 57 | 337 |
-| last60d | 2026-10-09 | 10 | 728 | 203 | 177 | 96 | 861 |
-| 90d | 2026-09-09 | 13 | 1072 | 223 | 254 | 123 | 1250 |
-| last180d | 2026-06-11 | 27 | 1646 | 253 | 471 | 164 | 2023 |
-| 360d | 2025-12-13 | 51 | 2848 | 277 | 938 | 222 | 3763 |
-| last720d | 2024-12-18 | 95 | 4597 | 285 | 2128 | 280 | 4888 |
+| 30d | 2026-11-09 | 4 | 233 | 151 | 69 | 53 | 344 |
+| last60d | 2026-10-10 | 10 | 722 | 206 | 180 | 92 | 868 |
+| 90d | 2026-09-10 | 13 | 1059 | 226 | 254 | 118 | 1257 |
+| last180d | 2026-06-12 | 27 | 1648 | 255 | 472 | 158 | 2030 |
+| 360d | 2025-12-14 | 51 | 2848 | 280 | 937 | 219 | 3770 |
+| last720d | 2024-12-19 | 95 | 4600 | 288 | 2132 | 276 | 4893 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:01:51Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:30:15Z._
