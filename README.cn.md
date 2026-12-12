@@ -14,15 +14,15 @@ x install biome
 
 ## 代码洞察
 
-合计: **1,562,343** 行代码（覆盖前 5 种语言、共 **14358** 个文件）。
+合计: **1,567,546** 行代码（覆盖前 5 种语言、共 **14449** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,194,535 | 19,441 | 90,086 | 5647 |
-| TypeScript | 123,804 | 17,985 | 8,512 | 2366 |
-| Json | 77,373 | 0 | 36 | 1798 |
-| JavaScript | 76,187 | 7,304 | 11,898 | 3643 |
-| Css | 19,859 | 1,195 | 3,907 | 904 |
+| Rust | 1,197,538 | 19,513 | 90,338 | 5663 |
+| TypeScript | 124,266 | 18,076 | 8,583 | 2384 |
+| Json | 77,947 | 0 | 36 | 1828 |
+| JavaScript | 77,301 | 7,371 | 12,097 | 3668 |
+| Css | 19,881 | 1,197 | 3,909 | 906 |
 
 ## 源代码
 
@@ -32,41 +32,41 @@ x install biome
 
 ## 发布
 
-- **最新版本**: `@biomejs/biome@2.6.10` (2026-12-03)
-- **最近提交**: 2026-12-10
+- **最新版本**: `@biomejs/biome@2.6.11` (2026-12-12)
+- **最近提交**: 2026-12-12
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 26,429 · **Fork**: 1,485 · **开放 issue**: 3,861 · **贡献者**: 812
+- **Star**: 26,423 · **Fork**: 1,464 · **开放 issue**: 3,861 · **贡献者**: 811
 
 ## 累计统计
 
-- **发布数**: 171 · **已合并 PR**: 7260 · **开放 PR**: 296 · **已关闭 issue**: 3573 · **开放 issue**: 288 · **提交数**: 12004
+- **发布数**: 172 · **已合并 PR**: 7273 · **开放 PR**: 285 · **已关闭 issue**: 3577 · **开放 issue**: 284 · **提交数**: 12018
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 219 | 157 | 65 | 49 | 358 |
-| last60d | 2026-10-12 | 10 | 705 | 214 | 180 | 91 | 882 |
-| 90d | 2026-09-12 | 12 | 1047 | 234 | 252 | 116 | 1271 |
-| last180d | 2026-06-14 | 25 | 1653 | 263 | 465 | 157 | 2044 |
-| 360d | 2025-12-16 | 50 | 2841 | 288 | 925 | 218 | 3784 |
-| last720d | 2024-12-21 | 95 | 4606 | 296 | 2130 | 274 | 4896 |
+| 30d | 2026-11-12 | 4 | 223 | 145 | 62 | 42 | 378 |
+| last60d | 2026-10-13 | 11 | 698 | 201 | 175 | 86 | 902 |
+| 90d | 2026-09-13 | 13 | 1057 | 223 | 254 | 112 | 1291 |
+| last180d | 2026-06-15 | 26 | 1655 | 252 | 457 | 151 | 2064 |
+| 360d | 2025-12-17 | 51 | 2851 | 277 | 927 | 214 | 3804 |
+| last720d | 2024-12-22 | 96 | 4618 | 285 | 2132 | 270 | 4908 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [biome-darwin-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-darwin-arm64) | 72.6 MiB | `native/darwin/arm64` |
-| [biome-darwin-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-darwin-x64) | 76.1 MiB | `native/darwin/x64` |
-| [biome-linux-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-arm64) | 75.9 MiB | `native/linux/arm64` |
-| [biome-linux-arm64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-arm64-musl) | 71.4 MiB | `native/linux/arm64/musl` |
-| [biome-linux-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-x64) | 83.3 MiB | `other` |
-| [biome-linux-x64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-x64-musl) | 79.7 MiB | `other` |
-| [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-win32-arm64.exe) | 87.0 MiB | `native/win/arm64` |
-| [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-win32-x64.exe) | 101.7 MiB | `native/win/x64` |
+| [biome-darwin-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-darwin-arm64) | 73.2 MiB | `native/darwin/arm64` |
+| [biome-darwin-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-darwin-x64) | 76.7 MiB | `native/darwin/x64` |
+| [biome-linux-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-arm64) | 76.5 MiB | `native/linux/arm64` |
+| [biome-linux-arm64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-arm64-musl) | 72.0 MiB | `native/linux/arm64/musl` |
+| [biome-linux-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-x64) | 84.0 MiB | `other` |
+| [biome-linux-x64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-x64-musl) | 80.3 MiB | `other` |
+| [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-win32-arm64.exe) | 87.7 MiB | `native/win/arm64` |
+| [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-win32-x64.exe) | 102.5 MiB | `native/win/x64` |
 
 ## 发行版状态
 
@@ -89,4 +89,4 @@ biome 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:00:19Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T14:44:54Z._

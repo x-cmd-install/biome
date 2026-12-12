@@ -14,15 +14,15 @@ x install biome
 
 ## Code insight
 
-Total: **1,562,343** lines of code across **14358** files in the top 5 languages.
+Total: **1,567,546** lines of code across **14449** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,194,535 | 19,441 | 90,086 | 5647 |
-| TypeScript | 123,804 | 17,985 | 8,512 | 2366 |
-| Json | 77,373 | 0 | 36 | 1798 |
-| JavaScript | 76,187 | 7,304 | 11,898 | 3643 |
-| Css | 19,859 | 1,195 | 3,907 | 904 |
+| Rust | 1,197,538 | 19,513 | 90,338 | 5663 |
+| TypeScript | 124,266 | 18,076 | 8,583 | 2384 |
+| Json | 77,947 | 0 | 36 | 1828 |
+| JavaScript | 77,301 | 7,371 | 12,097 | 3668 |
+| Css | 19,881 | 1,197 | 3,909 | 906 |
 
 ## Source
 
@@ -32,41 +32,41 @@ Total: **1,562,343** lines of code across **14358** files in the top 5 languages
 
 ## Release
 
-- **Latest**: `@biomejs/biome@2.6.10` (2026-12-03)
-- **Last commit**: 2026-12-10
+- **Latest**: `@biomejs/biome@2.6.11` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 26,429 · **Forks**: 1,485 · **Open issues**: 3,861 · **Contributors**: 812
+- **Stars**: 26,423 · **Forks**: 1,464 · **Open issues**: 3,861 · **Contributors**: 811
 
 ## Totals (cumulative)
 
-- **Releases**: 171 · **Merged PRs**: 7260 · **Open PRs**: 296 · **Closed issues**: 3573 · **Open issues**: 288 · **Commits**: 12004
+- **Releases**: 172 · **Merged PRs**: 7273 · **Open PRs**: 285 · **Closed issues**: 3577 · **Open issues**: 284 · **Commits**: 12018
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 4 | 219 | 157 | 65 | 49 | 358 |
-| last60d | 2026-10-12 | 10 | 705 | 214 | 180 | 91 | 882 |
-| 90d | 2026-09-12 | 12 | 1047 | 234 | 252 | 116 | 1271 |
-| last180d | 2026-06-14 | 25 | 1653 | 263 | 465 | 157 | 2044 |
-| 360d | 2025-12-16 | 50 | 2841 | 288 | 925 | 218 | 3784 |
-| last720d | 2024-12-21 | 95 | 4606 | 296 | 2130 | 274 | 4896 |
+| 30d | 2026-11-12 | 4 | 223 | 145 | 62 | 42 | 378 |
+| last60d | 2026-10-13 | 11 | 698 | 201 | 175 | 86 | 902 |
+| 90d | 2026-09-13 | 13 | 1057 | 223 | 254 | 112 | 1291 |
+| last180d | 2026-06-15 | 26 | 1655 | 252 | 457 | 151 | 2064 |
+| 360d | 2025-12-17 | 51 | 2851 | 277 | 927 | 214 | 3804 |
+| last720d | 2024-12-22 | 96 | 4618 | 285 | 2132 | 270 | 4908 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [biome-darwin-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-darwin-arm64) | 72.6 MiB | `native/darwin/arm64` |
-| [biome-darwin-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-darwin-x64) | 76.1 MiB | `native/darwin/x64` |
-| [biome-linux-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-arm64) | 75.9 MiB | `native/linux/arm64` |
-| [biome-linux-arm64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-arm64-musl) | 71.4 MiB | `native/linux/arm64/musl` |
-| [biome-linux-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-x64) | 83.3 MiB | `other` |
-| [biome-linux-x64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-x64-musl) | 79.7 MiB | `other` |
-| [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-win32-arm64.exe) | 87.0 MiB | `native/win/arm64` |
-| [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-win32-x64.exe) | 101.7 MiB | `native/win/x64` |
+| [biome-darwin-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-darwin-arm64) | 73.2 MiB | `native/darwin/arm64` |
+| [biome-darwin-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-darwin-x64) | 76.7 MiB | `native/darwin/x64` |
+| [biome-linux-arm64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-arm64) | 76.5 MiB | `native/linux/arm64` |
+| [biome-linux-arm64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-arm64-musl) | 72.0 MiB | `native/linux/arm64/musl` |
+| [biome-linux-x64](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-x64) | 84.0 MiB | `other` |
+| [biome-linux-x64-musl](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-linux-x64-musl) | 80.3 MiB | `other` |
+| [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-win32-arm64.exe) | 87.7 MiB | `native/win/arm64` |
+| [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.11/biome-win32-x64.exe) | 102.5 MiB | `native/win/x64` |
 
 ## Distribution status
 
@@ -89,4 +89,4 @@ Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:00:18Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:44:54Z._
