@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 76725696,
       "digest": "sha256:d8242c51befc5685867cf6d103455e67a54a3de203f2287887806a95352f3f2b",
-      "download_count": 1040,
+      "download_count": 1173,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:04Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-arm64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 80420912,
       "digest": "sha256:5f0719892639cbc60736db80f904a17dfbe678ac8828400c2aa6f568cae2f8ed",
-      "download_count": 341,
+      "download_count": 385,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-darwin-x64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 80231664,
       "digest": "sha256:d79702c12ec362865d8865a0ab4932797bb337bf3ab71377180bd7a174a0057e",
-      "download_count": 576,
+      "download_count": 754,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 75507712,
       "digest": "sha256:05e787e03ae6fab32f20da72cecfd46f9791ae5794358e7aafd2c3af8c21a770",
-      "download_count": 191,
+      "download_count": 225,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-arm64-musl"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 88052216,
       "digest": "sha256:c94c3ec02725db5bbeef2904990238f0321e8ba7c6a9f98b94f294719b0d3173",
-      "download_count": 13860,
+      "download_count": 17431,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 84155944,
       "digest": "sha256:79a2aa4263eaea099f36d54718476eb419aea23baffc3b9bbcad157497c8a893",
-      "download_count": 705,
+      "download_count": 865,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-linux-x64-musl"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 91935744,
       "digest": "sha256:ff540c335813319ad8e1b6f060b29aada0868199ba3f2d4ccc8a0f348289a186",
-      "download_count": 135,
+      "download_count": 151,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:05Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-arm64.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 107469824,
       "digest": "sha256:e9d5bfdb7fbcad553b1b3633b2001c6bba7d0c231c59618aaca8e749d3b7eb07",
-      "download_count": 970,
+      "download_count": 1130,
       "created_at": "2026-12-12T14:35:59Z",
       "updated_at": "2026-12-12T14:36:06Z",
       "browser_download_url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.11/biome-win32-x64.exe"
