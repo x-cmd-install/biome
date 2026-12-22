@@ -14,7 +14,7 @@ x install biome
 
 ## Code insight
 
-Total: **1,579,696** lines of code across **14531** files in the top 5 languages.
+Total: **1,579,704** lines of code across **14531** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -38,22 +38,22 @@ Total: **1,579,696** lines of code across **14531** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 26,435 · **Forks**: 1,486 · **Open issues**: 3,871 · **Contributors**: 818
+- **Stars**: 26,465 · **Forks**: 1,425 · **Open issues**: 3,872 · **Contributors**: 818
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 7311 · **Open PRs**: 302 · **Closed issues**: 3584 · **Open issues**: 287 · **Commits**: 12055
+- **Releases**: 172 · **Merged PRs**: 7316 · **Open PRs**: 305 · **Closed issues**: 3584 · **Open issues**: 288 · **Commits**: 12060
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 159 | 117 | 48 | 30 | 200 |
-| last60d | 2026-10-22 | 9 | 577 | 208 | 152 | 84 | 737 |
-| 90d | 2026-09-22 | 12 | 1016 | 241 | 234 | 112 | 1206 |
-| last180d | 2026-06-24 | 25 | 1644 | 272 | 450 | 152 | 2041 |
-| 360d | 2025-12-26 | 50 | 2844 | 297 | 915 | 217 | 3757 |
-| last720d | 2024-12-31 | 96 | 4630 | 302 | 2130 | 273 | 4918 |
+| 30d | 2026-11-22 | 3 | 151 | 118 | 46 | 29 | 205 |
+| last60d | 2026-10-23 | 9 | 540 | 209 | 151 | 85 | 742 |
+| 90d | 2026-09-23 | 12 | 1009 | 244 | 234 | 112 | 1211 |
+| last180d | 2026-06-25 | 25 | 1644 | 274 | 450 | 152 | 2046 |
+| 360d | 2025-12-27 | 50 | 2840 | 300 | 913 | 217 | 3762 |
+| last720d | 2025-01-01 | 96 | 4634 | 305 | 2130 | 274 | 4923 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:24:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:36:50Z._
