@@ -1,0 +1,197 @@
+about:
+  description: "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP."
+  license: Apache-2.0
+  homepage: https://biomejs.dev
+  head: fe18712
+  archived: false
+  latestVersion: "@biomejs/biome@2.6.12"
+  latestRelease: "@biomejs/biome@2.6.12"
+  latestPrerelease: "@biomejs/js-api@v0.8.0-beta.3"
+  collectedAt: 2026-12-24T06:01:39Z
+timeline:
+  created: 2023-07-27
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
+  lastPrerelease: 2025-06-02
+popularity:
+  star: 26520
+  watcher: 133
+  fork: 1433
+  release: 173
+  contributor: 817
+  pullRequest: 8564
+  issue: 3875
+language:
+  Rust: 36187680
+  JavaScript: 2816246
+  TypeScript: 1778851
+  CSS: 572369
+  Vue: 512039
+  SCSS: 389505
+  Svelte: 250218
+  HTML: 242392
+  Astro: 121205
+  Just: 15893
+  Shell: 9491
+  MDX: 7347
+  RenderScript: 4
+totalBytes: 42903240
+recent:
+  last30d:
+    since: 2026-11-24
+    release: 4
+    mergedPR: 151
+    openPR: 92
+    closedIssue: 35
+    openIssue: 29
+    commit: 218
+  last60d:
+    since: 2026-10-25
+    release: 9
+    mergedPR: 513
+    openPR: 177
+    closedIssue: 137
+    openIssue: 83
+    commit: 755
+  last90d:
+    since: 2026-09-25
+    release: 13
+    mergedPR: 1005
+    openPR: 213
+    closedIssue: 217
+    openIssue: 109
+    commit: 1224
+  last180d:
+    since: 2026-06-27
+    release: 26
+    mergedPR: 1649
+    openPR: 244
+    closedIssue: 447
+    openIssue: 154
+    commit: 2059
+  last360d:
+    since: 2025-12-29
+    release: 51
+    mergedPR: 2834
+    openPR: 270
+    closedIssue: 911
+    openIssue: 219
+    commit: 3775
+  last720d:
+    since: 2025-01-03
+    release: 97
+    mergedPR: 4643
+    openPR: 275
+    closedIssue: 2128
+    openIssue: 276
+    commit: 4930
+total:
+  release: 173
+  mergedPR: 7328
+  openPR: 275
+  closedIssue: 3586
+  openIssue: 289
+  commit: 12072
+---
+path: /home/runner/.x-repo/github.com/biomejs/biome
+collectedAt: 2026-12-24T06:02:36Z
+loc:
+  Rust:
+    code: 1208480
+    comments: 19771
+    blanks: 91238
+    files: 5718
+  TypeScript:
+    code: 125422
+    comments: 18284
+    blanks: 8832
+    files: 2401
+  JavaScript:
+    code: 78954
+    comments: 7448
+    blanks: 12251
+    files: 3700
+  Json:
+    code: 78535
+    comments: 0
+    blanks: 36
+    files: 1841
+  Css:
+    code: 19946
+    comments: 1200
+    blanks: 3917
+    files: 911
+  Html:
+    code: 16833
+    comments: 795
+    blanks: 1369
+    files: 700
+  Sass:
+    code: 13817
+    comments: 679
+    blanks: 2210
+    files: 798
+  Svelte:
+    code: 10524
+    comments: 712
+    blanks: 1187
+    files: 975
+  Jsx:
+    code: 10324
+    comments: 998
+    blanks: 1573
+    files: 636
+  Yaml:
+    code: 5422
+    comments: 374
+    blanks: 975
+    files: 612
+  Vue:
+    code: 4900
+    comments: 1042
+    blanks: 582
+    files: 1449
+  Toml:
+    code: 4612
+    comments: 108
+    blanks: 543
+    files: 119
+  Graphql:
+    code: 3184
+    comments: 235
+    blanks: 1089
+    files: 206
+  Tsx:
+    code: 1820
+    comments: 219
+    blanks: 356
+    files: 157
+  Sh:
+    code: 300
+    comments: 67
+    blanks: 48
+    files: 9
+  Svg:
+    code: 51
+    comments: 4
+    blanks: 1
+    files: 12
+  Markdown:
+    code: 0
+    comments: 46571
+    blanks: 22572
+    files: 1476
+  Text:
+    code: 0
+    comments: 446
+    blanks: 1
+    files: 144
+total:
+  code: 1616233
+  comments: 188860
+  blanks: 172855
+  files: 21864
+---
+
+---
