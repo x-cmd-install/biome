@@ -38,22 +38,22 @@ x install biome
 
 ## 流行度
 
-- **Star**: 26,548 · **Fork**: 1,432 · **开放 issue**: 3,877 · **贡献者**: 818
+- **Star**: 26,570 · **Fork**: 1,438 · **开放 issue**: 3,882 · **贡献者**: 818
 
 ## 累计统计
 
-- **发布数**: 173 · **已合并 PR**: 7332 · **开放 PR**: 277 · **已关闭 issue**: 3589 · **开放 issue**: 288 · **提交数**: 12077
+- **发布数**: 173 · **已合并 PR**: 7332 · **开放 PR**: 287 · **已关闭 issue**: 3589 · **开放 issue**: 293 · **提交数**: 12077
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 131 | 90 | 32 | 26 | 223 |
-| last60d | 2026-10-27 | 9 | 506 | 177 | 131 | 78 | 760 |
-| 90d | 2026-09-27 | 13 | 1002 | 214 | 218 | 109 | 1229 |
-| last180d | 2026-06-29 | 26 | 1647 | 245 | 445 | 148 | 2064 |
-| 360d | 2025-12-31 | 51 | 2830 | 272 | 905 | 218 | 3780 |
-| last720d | 2025-01-05 | 97 | 4645 | 277 | 2126 | 275 | 4933 |
+| 30d | 2026-11-27 | 3 | 119 | 99 | 32 | 31 | 132 |
+| last60d | 2026-10-28 | 9 | 503 | 185 | 127 | 83 | 590 |
+| 90d | 2026-09-28 | 13 | 979 | 224 | 217 | 114 | 1136 |
+| last180d | 2026-06-30 | 26 | 1644 | 255 | 443 | 150 | 2013 |
+| 360d | 2026-01-01 | 51 | 2827 | 282 | 905 | 223 | 3703 |
+| last720d | 2025-01-06 | 97 | 4639 | 287 | 2123 | 280 | 4932 |
 
 ## Release 资产
 
@@ -68,6 +68,18 @@ x install biome
 | [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.12/biome-win32-arm64.exe) | 85.5 MiB | `native/win/arm64` |
 | [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.12/biome-win32-x64.exe) | 100.1 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/biome) 上共有 **20** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.6.12` | ✅ latest |
+| Homebrew | `2.6.12` | ✅ latest |
+| Nix unstable | `2.6.10` | ⚠️ outdated |
+| Alpine edge | `2.3.13` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.5.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 biome 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `biome` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +89,4 @@ biome 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:45:48Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:38:32Z._
