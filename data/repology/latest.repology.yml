@@ -1,27 +1,14 @@
-- repo: nix_stable_25_11
-  srcname: biome
-  visiblename: biome
-  version: 2.3.6
-  origversion: null
-  status: outdated
-  summary: Toolchain of the web
-  maintainers:
-    - isabel@isabelroses.com
-    - me@wrb.bz
-    - eveeg1971@gmail.com
-  licenses:
-    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: biome
   binname: biome
   visiblename: biome
   version: 2.3.13
-  origversion: 2.3.13-r0
+  origversion: 2.3.13-r1
   status: outdated
   summary: Toolchain of the web
   maintainers:
-    - matthias@ahouansou.cz
+    - fallback-mnt-alpine@repology
   licenses:
     - MIT
 - repo: alt_p11
@@ -74,6 +61,18 @@
   origversion: null
   status: outdated
   summary: A community distro of Chef Habitat Application Automation.
+- repo: freebsd
+  srcname: devel/biome
+  binname: biome
+  visiblename: devel/biome
+  version: 2.6.12
+  origversion: null
+  status: newest
+  summary: Formatter and linter for JavaScript, TypeScript, JSON and CSS
+  maintainers:
+    - longros@freebsd.org
+  categories:
+    - devel
 - repo: homebrew
   srcname: biome
   visiblename: biome
@@ -104,9 +103,9 @@
   srcname: biome
   binname: biome
   visiblename: biome
-  version: 2.6.11
-  origversion: 2.6.11-1
-  status: outdated
+  version: 2.6.12
+  origversion: 2.6.12-1
+  status: newest
   summary: Formatter, linter, and more for Javascript, Typescript, JSON, and CSS
   licenses:
     - MIT
@@ -154,6 +153,19 @@
   maintainers:
     - figsoda@pm.me
     - isabel@isabelroses.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: biome
+  visiblename: biome
+  version: 2.3.6
+  origversion: null
+  status: outdated
+  summary: Toolchain of the web
+  maintainers:
+    - isabel@isabelroses.com
+    - me@wrb.bz
+    - eveeg1971@gmail.com
   licenses:
     - MIT
 - repo: nix_stable_26_05
