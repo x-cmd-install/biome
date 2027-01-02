@@ -38,22 +38,22 @@ Total: **1,592,295** lines of code across **14939** files in the top 5 languages
 
 ## Popularity
 
-- **Stars**: 26,637 · **Forks**: 1,449 · **Open issues**: 3,919 · **Contributors**: 820
+- **Stars**: 26,653 · **Forks**: 1,458 · **Open issues**: 3,923 · **Contributors**: 820
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 7367 · **Open PRs**: 303 · **Closed issues**: 3606 · **Open issues**: 313 · **Commits**: 12112
+- **Releases**: 173 · **Merged PRs**: 7367 · **Open PRs**: 308 · **Closed issues**: 3606 · **Open issues**: 317 · **Commits**: 12112
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 95 | 103 | 28 | 53 | 175 |
-| last60d | 2026-11-02 | 8 | 464 | 192 | 123 | 98 | 633 |
-| 90d | 2026-10-03 | 12 | 939 | 237 | 224 | 129 | 1179 |
-| last180d | 2026-07-05 | 25 | 1657 | 270 | 452 | 169 | 2056 |
-| 360d | 2026-01-06 | 50 | 2832 | 297 | 910 | 239 | 3746 |
-| last720d | 2025-01-11 | 97 | 4658 | 303 | 2132 | 300 | 4942 |
+| 30d | 2026-12-03 | 3 | 93 | 107 | 27 | 56 | 175 |
+| last60d | 2026-11-03 | 8 | 431 | 197 | 116 | 99 | 633 |
+| 90d | 2026-10-04 | 12 | 922 | 240 | 223 | 132 | 1179 |
+| last180d | 2026-07-06 | 25 | 1647 | 275 | 450 | 173 | 2056 |
+| 360d | 2026-01-07 | 50 | 2830 | 302 | 907 | 243 | 3746 |
+| last720d | 2025-01-12 | 97 | 4658 | 308 | 2132 | 304 | 4941 |
 
 ## Release assets
 
@@ -68,18 +68,6 @@ Total: **1,592,295** lines of code across **14939** files in the top 5 languages
 | [biome-win32-arm64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.12/biome-win32-arm64.exe) | 85.5 MiB | `native/win/arm64` |
 | [biome-win32-x64.exe](https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.12/biome-win32-x64.exe) | 100.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **21** distros on [repology.org](https://repology.org/project/biome). **7** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.6.12` | ✅ latest |
-| Homebrew | `2.6.12` | ✅ latest |
-| Nix unstable | `2.6.10` | ⚠️ outdated |
-| Alpine edge | `2.3.13` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.5.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `biome` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +77,4 @@ Install metadata for biome lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:15Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:57:13Z._
